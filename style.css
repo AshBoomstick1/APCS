@@ -37,6 +37,10 @@ h2 {
     padding: 20px;
     margin: 10px;
     display: grid;
+    grid-auto-columns: minmax(max-content, 2fr);
+}
+
+@media screen and (min-width: 100px) and (max-width: 600px) {
     grid-template-columns: 1fr;
 }
 
